@@ -1,0 +1,24 @@
+{
+    "name": "discussion-tree-app",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview",
+        "server": "node server.js",
+        "start": "npm-run-all --parallel dev server"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "express": "^4.18.2",
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1",
+        "sqlite3": "^5.1.6"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-react": "^4.3.1",
+        "npm-run-all": "^4.1.5",
+        "vite": "^5.4.1"
+    }
+}
